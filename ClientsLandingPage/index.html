@@ -3,18 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Got a game idea? | Hamdoon Shafieen, game developer</title>
+<title>Game development services | Tantrum Games Studio</title>
 <meta name="description" content="Unity games built from your idea, for mobile, PC and web. Simple games from $199.">
 <meta property="og:title" content="Got a game idea? Let’s build it.">
 <meta property="og:description" content="Simple games from $199. No coding needed.">
 <meta property="og:image" content="https://play-lh.googleusercontent.com/GFFyzmDKqHYGdORTTybrOihX2EsDd0rlwX2kqOZRgcN27db6rmQiFScgekEEQa9jv6miLEP58TdJ_V3hWxvAQEc=w526-h296">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%232b21c9'/><path d='M11 8l14 8-14 8z' fill='%23ffc928'/></svg>">
-<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 :root{--blue:#2b21c9;--deep:#140f5c;--sun:#ffc928;--coral:#ff5a5f;--paper:#f6f5ff;--ink:#171439;color-scheme:light}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--paper);color:var(--ink);font:400 17px/1.65 Figtree,system-ui,sans-serif;overflow-x:hidden}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.65 Inter,system-ui,sans-serif;overflow-x:hidden}
 .wrap{max-width:1120px;margin:auto;padding-left:24px;padding-right:24px}
 h1,h2,h3,.logo,.cost{font-family:'Lilita One',Impact,sans-serif;font-weight:400;line-height:1.08}
 h1{font-size:clamp(3rem,7vw,5.6rem)}
@@ -24,7 +23,7 @@ section{padding:88px 0}
 .hero,.dark{background:radial-gradient(circle at 80% 20%,#5b45ff,var(--blue) 40%,var(--deep));color:#fff}
 nav{display:flex;justify-content:space-between;align-items:center;padding-top:22px;gap:12px}
 .logo{font-size:1.4rem}
-.btn,button{display:inline-block;background:var(--sun);color:var(--ink);border:0;border-radius:14px;padding:13px 26px;font:800 1.05rem Figtree,system-ui,sans-serif;text-decoration:none;box-shadow:0 5px 0 #b77f00;cursor:pointer}
+.btn,button{display:inline-block;background:var(--sun);color:var(--ink);border:0;border-radius:14px;padding:13px 26px;font:800 1.05rem Inter,system-ui,sans-serif;text-decoration:none;box-shadow:0 5px 0 #b77f00;cursor:pointer}
 .btn:active,button:active{transform:translateY(4px);box-shadow:0 1px 0 #b77f00}
 .intro{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding-top:72px;padding-bottom:96px}
 .intro p{font-size:1.2rem;margin:22px 0 32px;max-width:48ch;color:#dedbff}
@@ -84,15 +83,36 @@ textarea{resize:none}
 .shots .pair img:nth-child(2){transform:rotate(3deg)}
 .pair{grid-template-columns:repeat(2,minmax(0,190px));justify-content:center;gap:28px;margin-top:-30px;position:relative}
 .shots .pair img{aspect-ratio:9/16}
+
+:root{--blue:#E86335;--paper:#090A0F;--ink:#f1f5f9;color-scheme:dark}
+body{font-family:Inter,system-ui,sans-serif}
+h1,h2,h3,.logo,.cost,.stats b{font-family:Montserrat,sans-serif;font-weight:800}
+h1{font-size:clamp(2.4rem,5vw,4rem)}h2{font-size:clamp(1.7rem,3.5vw,2.4rem)}h3{font-size:1.25rem}
+.hero,.dark{background:radial-gradient(circle at 85% 10%,#3a1710,transparent 45%),radial-gradient(circle at 0 0,#2a070c,transparent 40%),#090A0F}
+.intro p{color:#cbd5e1}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-size:1rem;letter-spacing:.12em}
+.btn,button{background:linear-gradient(135deg,#800B16,#C84B20);color:#fff;box-shadow:none}
+.btn:active,button:active{box-shadow:none}
+.chips button{background:transparent}
+img{background:#12141D}.shots img{border-color:#232736}
+.stats{background:#12141D;border-block:1px solid #232736}.stats b{color:#E86335}
+.card,details,form{background:#12141D;border:1px solid #232736;box-shadow:none;color:#f1f5f9}
+.card.hot{background:#12141D;border:2px solid #C84B20}
+.card.hot .btn{background:linear-gradient(135deg,#800B16,#C84B20)!important}
+input,select,textarea{border-color:#3a3f55;background:#090A0F}
+form a{color:#E86335}
+footer{background:#06070B;color:#94a3b8;border-top:1px solid #232736}
+.sticky{color:#fff}
+@media(max-width:520px){.logo{font-size:.8rem}}
 </style>
 </head>
 <body>
 <header class="hero">
-<nav class="wrap"><span class="logo">Hamdoon Shafieen</span><div class="links"><a href="#work">Games</a><a href="#prices">Prices</a><a href="#faq">Questions</a><a class="btn" href="#start">Send your idea</a></div></nav>
+<nav class="wrap"><a class="logo" href="/"><svg viewBox="0 0 200 145" width="40" height="30" aria-hidden="true"><polygon points="103,10 75,78 88,108 128,85" fill="#800B16"/><polygon points="22,38 72,78 89,130 45,122" fill="#C84B20"/><polygon points="90,112 96,129 148,121 190,46" fill="#C84B20"/></svg>TANTRUM GAMES STUDIO</a><div class="links"><a href="/">Studio home</a><a href="#work">Games</a><a href="#prices">Prices</a><a href="#faq">Questions</a><a class="btn" href="#start">Send your idea</a></div></nav>
 <div class="wrap intro">
 <div>
 <h1>Got a game idea? Let’s build it.</h1>
-<p>No coding needed. Tell me what you imagine, and I’ll turn it into a game for mobile, PC or web, with a team sized to your project.</p>
+<p>No coding needed. Tell us what you imagine, and we’ll turn it into a game for mobile, PC or web, with a team sized to your project.</p>
 <a class="btn" href="#start">Start my game</a>
 </div>
 <div class="shots">
@@ -101,10 +121,10 @@ textarea{resize:none}
 </div>
 </div>
 </header>
-<div class="stats"><div class="wrap"><div><b>6 years</b>building games and software</div><div><b>30+</b>client games and projects</div><div><b>18M+</b>downloads of five Android games I worked on</div></div></div>
+<div class="stats"><div class="wrap"><div><b>6 years</b>building games and software</div><div><b>30+</b>client games and projects</div><div><b>18M+</b>downloads of five Android games our team worked on</div></div></div>
 <main>
 <section class="wrap work" id="work">
-<h2>Games I’ve worked on</h2>
+<h2>Games our team has worked on</h2>
 <div class="grid">
 <figure><a href="https://store.steampowered.com/app/3962760/Quess/"><img src="https://play-lh.googleusercontent.com/GFFyzmDKqHYGdORTTybrOihX2EsDd0rlwX2kqOZRgcN27db6rmQiFScgekEEQa9jv6miLEP58TdJ_V3hWxvAQEc=w526-h296" alt=""><figcaption>Quess: multiplayer board games</figcaption></a></figure>
 <figure><a href="https://play.google.com/store/apps/details?id=com.frolics.car.stunt.race.master3d&pcampaignid=web_share"><img src="https://play-lh.googleusercontent.com/ZAQTIGKKz9mnjuwJoOr4Vn3sgG1EdnhksvGRbdZjKa40I8I5H50X9B_Imre5UKlyFLjzuddNoMmu2fTNT722tns=w526-h296" alt=""><figcaption>Car Stunt Games 3D: gameplay</figcaption></a></figure>
@@ -121,7 +141,7 @@ textarea{resize:none}
 </section>
 <section class="wrap" style="padding-top:0">
 <h2>From idea to game</h2>
-<ol class="steps"><li><h3>Share</h3>Send your idea with the form.</li><li><h3>Plan</h3>I reply with questions, a quote and a timeline.</li><li><h3>Build</h3>You pay the first part and work starts.</li><li><h3>Play</h3>You test it, we make the agreed changes, and you pay the rest.</li></ol>
+<ol class="steps"><li><h3>Share</h3>Send your idea with the form.</li><li><h3>Plan</h3>We reply with questions, a quote and a timeline.</li><li><h3>Build</h3>You pay the first part and work starts.</li><li><h3>Play</h3>You test it, we make the agreed changes, and you pay the rest.</li></ol>
 </section>
 <section class="dark" id="start">
 <div class="wrap split">
@@ -134,7 +154,7 @@ textarea{resize:none}
 <label>WhatsApp number (optional)<input name="whatsapp" type="tel" autocomplete="tel"></label>
 <label class="trap" aria-hidden="true">Leave empty<input name="website" tabindex="-1" autocomplete="off"></label>
 <button>Send my idea</button>
-<small>Your details are saved privately and used only to reply to you.</small>
+<small>Your details are saved privately and used only to reply to you. <a href="/privacy.html">Privacy Policy</a></small>
 <div id="msg" role="status"></div>
 </form>
 </div>
@@ -142,10 +162,11 @@ textarea{resize:none}
 <section class="wrap" id="faq">
 <h2>Good to know</h2>
 <details><summary>Will my game make money?</summary>It can. We add ads and in-app purchases so your game is set up to earn, and your earnings depend on how many people play it.</details>
-<details><summary>Can you publish it on Google Play?</summary>I can help you publish under your own account. Review takes extra time, and new personal accounts generally need a test with at least 12 people for 14 days before going public.</details>
+<details><summary>Can you publish it on Google Play?</summary>We can help you publish under your own account. Review takes extra time, and new personal accounts generally need a test with at least 12 people for 14 days before going public.</details>
 <details><summary>Who owns the game?</summary>We agree this in writing before work starts, including the code and any licensed art or sound.</details>
 </section>
 </main>
+<footer><a href="/">Studio home</a> | <a href="/privacy.html">Privacy Policy</a><br>© Tantrum Games Studio</footer>
 <a class="btn sticky" href="#start">Send your idea</a>
 <script>
 const URL_ = 'https://script.google.com/macros/s/AKfycbyd7P_8Y8YN2j6En3jzHHoDS-eUcezlvljH_yqZsdfBAjb3_L0fRbRig8z0dzs-3HaNQw/exec';
@@ -163,9 +184,9 @@ f.addEventListener('submit', async e => {
     const r = await fetch(URL_, {method:'POST', body:data});
     if (!(await r.json()).ok) throw new Error();
     f.reset();
-    msg.textContent = 'Your idea was sent. I’ll reply by email.';
+    msg.textContent = 'Your idea was sent. We’ll reply by email.';
   } catch {
-    msg.textContent = 'We couldn’t confirm your idea was sent. Please email it to shafieen777@gmail.com.';
+    msg.textContent = 'We couldn’t confirm your idea was sent. Please email it to tantrumgamesstudio40@gmail.com.';
   }
   b.disabled = false;
 });
