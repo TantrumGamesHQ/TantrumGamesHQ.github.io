@@ -256,7 +256,7 @@
                         <!-- Live Studio Metrics -->
                         <div class="grid grid-cols-2 gap-4 pt-6 border-t border-tantrum-border/80 max-w-lg mx-auto lg:mx-0">
                             <div>
-                                <div id="stat-games-count" class="font-display font-black text-2xl sm:text-3xl text-white">8</div>
+                                <div id="stat-games-count" class="font-display font-black text-2xl sm:text-3xl text-white">9</div>
                                 <div class="text-xs text-slate-400 font-medium mt-0.5">Published Titles</div>
                             </div>
                             <div>
@@ -537,11 +537,12 @@
          * ============================================================================
          */
         const RAW_GAME_URLS = [
+            "https://play.google.com/store/apps/details?id=com.TantrumGamesStudio.ParkKing",
             "https://play.google.com/store/apps/details?id=com.TantrumGamesStudio.BikeMud",
             "https://play.google.com/store/apps/details?id=com.TantrumGamesStudio.QuadbikeShooter",
             "https://play.google.com/store/apps/details?id=com.TantrumGamesStudio.fish.drop.merge.evolve",
             "https://play.google.com/store/apps/details?id=com.tantrumgame.blockpuzzle.blast",
-            "https://play.google.com/store/apps/details?id=com.tantrumgames.parkingjam",
+            "https://play.google.com/store/apps/details?id=com.TantrumGamesStudio.ParkingJam",
             "https://play.google.com/store/apps/details?id=com.tantrumgames.car.games.drift.race",
             "https://play.google.com/store/apps/details?id=com.tantrumgames.FlightRaidDronevsAirplane",
             "https://play.google.com/store/apps/details?id=com.tantrumgames.scrapstorm"
@@ -551,6 +552,15 @@
          * Curated game metadata and local icon filenames.
          */
         const GAME_CATALOG = {
+            "com.TantrumGamesStudio.ParkKing": {
+                title: "ParKing: Car Parking Games",
+                category: "Puzzle & Merge",
+                tagline: "Top-Down Precision Parking Challenge",
+                description: "Steer, shift gears and reverse into tight spots across 24 levels in four locations. Collect up to 72 medals and unlock 31 vehicles.",
+                accent: "#8B5CF6",
+                iconGlyph: "fa-car-side",
+                iconFile: "parkKing_icon.png"
+            },
             "com.tantrumgame.blockpuzzle.blast": {
                 title: "Block Puzzle Blast",
                 category: "Puzzle & Merge",
@@ -614,7 +624,7 @@
                 iconGlyph: "fa-plane",
                 iconFile: "flight_raid_icon.png"
             },
-            "com.tantrumgames.parkingjam": {
+            "com.TantrumGamesStudio.ParkingJam": {
                 title: "Parking Jam",
                 category: "Puzzle & Merge",
                 tagline: "Slide, Unblock & Escape the Traffic Jam",
