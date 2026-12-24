@@ -200,6 +200,10 @@ img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:18
 .work a{color:inherit;text-decoration:none}
 .work img{transition:transform .2s}
 .work a:hover img{transform:scale(1.03)}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;aspect-ratio:16/9;background:#0d1018;border-radius:18px;overflow:hidden;padding:6px;border:1px solid var(--border);transition:transform .2s}
+.trio img{width:100%;height:100%;aspect-ratio:auto;object-fit:cover;border-radius:10px}
+.work a:hover .trio{transform:scale(1.03)}
+.work a:hover .trio img{transform:none}
 .steps{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
 .steps li{counter-increment:s;border-top:5px solid var(--orange);padding-top:16px}
 .steps li::before{content:counter(s);font:800 2.5rem Montserrat,sans-serif;color:var(--accent);display:block;margin-bottom:6px}
@@ -357,8 +361,26 @@ footer a:hover{text-decoration:underline}
     <p class="section-sub">A look at games, mobile apps, and websites crafted by our team.</p>
     <div class="work-grid">
       <figure><a href="https://store.steampowered.com/app/3962760/Quess/"><img src="https://play-lh.googleusercontent.com/GFFyzmDKqHYGdORTTybrOihX2EsDd0rlwX2kqOZRgcN27db6rmQiFScgekEEQa9jv6miLEP58TdJ_V3hWxvAQEc=w526-h296" alt="Quess multiplayer board games" loading="lazy" decoding="async"><figcaption>Quess: multiplayer board games</figcaption></a></figure>
-      <figure><a href="https://play.google.com/store/apps/details?id=com.tantrumgame.blockpuzzle.blast"><img src="https://play-lh.googleusercontent.com/57NZhrXrnFLv3IEg0kYDCvzcg40bWma8XqRMz8VT0zGKRWi9HihcPzblMdiBqghcWYXMYBlFgQEBQOSGSSKs=w1052-h592" alt="Block Puzzle: Cozy Snacks gameplay screenshot" loading="lazy" decoding="async"><figcaption>Block Puzzle: Cozy Snacks</figcaption></a></figure>
-      <figure><a href="https://play.google.com/store/apps/details?id=com.TantrumGamesStudio.fish.drop.merge.evolve"><img src="https://play-lh.googleusercontent.com/gnVft_46MGlXjY-h9uSO4xKxSJg_3ABzoW1VlxNBZD73i1NA0mRmkky3GNRClXGR2FyYhcE1TVFrnBsXdDxbsDQ=w1052-h592" alt="Fish Drop: Merge &amp; Evolve gameplay screenshot" loading="lazy" decoding="async"><figcaption>Fish Drop: Merge &amp; Evolve</figcaption></a></figure>
+      <figure>
+        <a href="https://play.google.com/store/apps/details?id=com.tantrumgame.blockpuzzle.blast">
+          <div class="trio">
+            <img src="https://play-lh.googleusercontent.com/57NZhrXrnFLv3IEg0kYDCvzcg40bWma8XqRMz8VT0zGKRWi9HihcPzblMdiBqghcWYXMYBlFgQEBQOSGSSKs=w540-h960" alt="Block Puzzle: Cozy Snacks screenshot 1" loading="lazy" decoding="async">
+            <img src="https://play-lh.googleusercontent.com/cQ0-kqmEyNQdPuLLujEQ8YcZeo19WmZGUJUTaEOw4MH_hHEloI4AB7iteZ9Etj5yYfF9tZJK2WFo_TIS_epaRww=w540-h960" alt="Block Puzzle: Cozy Snacks screenshot 2" loading="lazy" decoding="async">
+            <img src="https://play-lh.googleusercontent.com/oFTBAcsGYMGW7FQ4qw2cQqFnrr9s-Gvq3DB29h39bRQBcKc3778M6FOV2V54OIcoVqrmKhDWZEA3W6Kyv0n5=w540-h960" alt="Block Puzzle: Cozy Snacks screenshot 3" loading="lazy" decoding="async">
+          </div>
+          <figcaption>Block Puzzle: Cozy Snacks</figcaption>
+        </a>
+      </figure>
+      <figure>
+        <a href="https://play.google.com/store/apps/details?id=com.TantrumGamesStudio.fish.drop.merge.evolve">
+          <div class="trio">
+            <img src="https://play-lh.googleusercontent.com/gnVft_46MGlXjY-h9uSO4xKxSJg_3ABzoW1VlxNBZD73i1NA0mRmkky3GNRClXGR2FyYhcE1TVFrnBsXdDxbsDQ=w540-h960" alt="Fish Drop: Merge &amp; Evolve screenshot 1" loading="lazy" decoding="async">
+            <img src="https://play-lh.googleusercontent.com/dyTq72VXJIsMsJR-mUtttXlz2rmWBJ_DI-HG_Yv4KFPnXnxA6aq6oWpgDuxJUIcae0Os7f5uno2kdY9xBQdwBw=w540-h960" alt="Fish Drop: Merge &amp; Evolve screenshot 2" loading="lazy" decoding="async">
+            <img src="https://play-lh.googleusercontent.com/MXrK0e2Wh_RxluimfYRDnbjPfy-yCxz5S8fr4Jhfr54yMahJ6c-Uq3EAdELAKpHX4tXzZKjmdcZ1UzwviwvLMg=w540-h960" alt="Fish Drop: Merge &amp; Evolve screenshot 3" loading="lazy" decoding="async">
+          </div>
+          <figcaption>Fish Drop: Merge &amp; Evolve</figcaption>
+        </a>
+      </figure>
       <figure><a href="#start" data-select-service="app"><img src="/app-showcase.jpg" alt="Booking and analytics mobile app interface mockup" loading="lazy" decoding="async"><figcaption>Mobile App: booking &amp; analytics UI</figcaption></a></figure>
       <figure><a href="#start" data-select-service="website"><img src="/website-showcase.jpg" alt="House and vacation rental booking website mockup" loading="lazy" decoding="async"><figcaption>Website: house booking platform</figcaption></a></figure>
     </div>
