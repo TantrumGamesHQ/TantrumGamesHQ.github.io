@@ -183,6 +183,8 @@ img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:18
 .stats b{display:block;font-size:2.3rem;color:var(--accent);margin-bottom:4px}
 .stats span{font-size:.92rem;color:var(--muted)}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.work-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:28px}
+.work-grid figure{flex:1 1 calc(33.333% - 20px);min-width:260px;max-width:360px}
 .services-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
 .card{position:relative;background:var(--card);border:1px solid var(--border);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:14px;transition:transform .2s,border-color .2s}
 .card:hover{transform:translateY(-3px);border-color:rgba(232,99,53,.55)}
@@ -260,7 +262,7 @@ footer a:hover{text-decoration:underline}
     <div class="links">
       <a href="/">Studio home</a>
       <a href="#services">Services</a>
-      <a href="#work">Games</a>
+      <a href="#work">Projects</a>
       <a href="#prices">Prices</a>
       <a href="#faq">FAQ</a>
       <a class="btn" href="#start">Order a project</a>
@@ -351,12 +353,14 @@ footer a:hover{text-decoration:underline}
   </section>
 
   <section class="wrap work" style="padding-top:0" id="work">
-    <h2>Games our team has worked on</h2>
-    <p class="section-sub">A look at titles from our flagship game development niche.</p>
-    <div class="grid">
+    <h2>Projects our team has worked on</h2>
+    <p class="section-sub">A look at games, mobile apps, and websites crafted by our team.</p>
+    <div class="work-grid">
       <figure><a href="https://store.steampowered.com/app/3962760/Quess/"><img src="https://play-lh.googleusercontent.com/GFFyzmDKqHYGdORTTybrOihX2EsDd0rlwX2kqOZRgcN27db6rmQiFScgekEEQa9jv6miLEP58TdJ_V3hWxvAQEc=w526-h296" alt="Quess multiplayer board games" loading="lazy" decoding="async"><figcaption>Quess: multiplayer board games</figcaption></a></figure>
       <figure><a href="https://play.google.com/store/apps/details?id=com.frolics.car.stunt.race.master3d&pcampaignid=web_share"><img src="https://play-lh.googleusercontent.com/ZAQTIGKKz9mnjuwJoOr4Vn3sgG1EdnhksvGRbdZjKa40I8I5H50X9B_Imre5UKlyFLjzuddNoMmu2fTNT722tns=w526-h296" alt="Car Stunt Games 3D" loading="lazy" decoding="async"><figcaption>Car Stunt Games 3D: gameplay</figcaption></a></figure>
       <figure><a href="https://play.google.com/store/apps/details?id=com.sg.hospital.simulator.game"><img src="https://play-lh.googleusercontent.com/mwHdia01JuV7YZ_ZtjND5BXNYpRm2jGE4mjo5A9etxhBxgjk6s1_huKyFazy8kr3k-nm8MUUDmvG0ShKj_4zwg=w526-h296" alt="Surgery Simulator" loading="lazy" decoding="async"><figcaption>Surgery Simulator: interactive play</figcaption></a></figure>
+      <figure><a href="#start" data-select-service="app"><img src="/app-showcase.jpg" alt="Booking and analytics mobile app interface mockup" loading="lazy" decoding="async"><figcaption>Mobile App: booking &amp; analytics UI</figcaption></a></figure>
+      <figure><a href="#start" data-select-service="website"><img src="/website-showcase.jpg" alt="Airbnb-style house and vacation rental booking website mockup" loading="lazy" decoding="async"><figcaption>Website: house booking platform</figcaption></a></figure>
     </div>
   </section>
 
