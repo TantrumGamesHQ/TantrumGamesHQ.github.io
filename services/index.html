@@ -3,206 +3,508 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Unity Game Development Services | Tantrum Games Studio</title>
+<title>Games, Apps, Websites &amp; Custom Software Development | Tantrum Games Studio</title>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<meta name="description" content="Hire Tantrum Games Studio to build your Unity game for mobile, PC or web. Simple games from $198. Send your idea and get a quote and timeline.">
+<meta name="description" content="Order custom game, mobile app, website, or software development from Tantrum Games Studio. Games are our flagship niche — share your requirements for a quote and timeline.">
 <link rel="canonical" href="https://tantrumgamesstudio.com/services/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Unity Game Development Services | Tantrum Games Studio">
-<meta property="og:description" content="Hire Tantrum Games Studio to build your Unity game for mobile, PC or web. Simple games from $198. Send your idea and get a quote and timeline.">
+<meta property="og:title" content="Games, Apps, Websites &amp; Custom Software Development | Tantrum Games Studio">
+<meta property="og:description" content="Order custom game, mobile app, website, or software development from Tantrum Games Studio. Games are our flagship niche — share your requirements for a quote and timeline.">
 <meta property="og:url" content="https://tantrumgamesstudio.com/services/">
 <meta property="og:image" content="https://play-lh.googleusercontent.com/GFFyzmDKqHYGdORTTybrOihX2EsDd0rlwX2kqOZRgcN27db6rmQiFScgekEEQa9jv6miLEP58TdJ_V3hWxvAQEc=w526-h296">
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--blue:#2b21c9;--deep:#140f5c;--sun:#ffc928;--coral:#ff5a5f;--paper:#f6f5ff;--ink:#171439;color-scheme:light}
+:root{
+  --accent:#E86335;
+  --orange:#C84B20;
+  --crimson:#800B16;
+  --bg:#090A0F;
+  --card:#12141D;
+  --border:#232736;
+  --ink:#f1f5f9;
+  --muted:#cbd5e1;
+  --dim:#94a3b8;
+  color-scheme:dark;
+}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--paper);color:var(--ink);font:400 17px/1.65 Inter,system-ui,sans-serif;overflow-x:hidden}
-.wrap{max-width:1120px;margin:auto;padding-left:24px;padding-right:24px}
-h1,h2,h3,.logo,.cost{font-family:'Lilita One',Impact,sans-serif;font-weight:400;line-height:1.08}
-h1{font-size:clamp(3rem,7vw,5.6rem)}
-h2{font-size:clamp(2rem,4.5vw,3.1rem);margin-bottom:32px}
-h3{font-size:1.5rem}
-section{padding:88px 0}
-.hero,.dark{background:radial-gradient(circle at 80% 20%,#5b45ff,var(--blue) 40%,var(--deep));color:#fff}
-nav{display:flex;justify-content:space-between;align-items:center;padding-top:22px;gap:12px}
-.logo{font-size:1.4rem}
-.btn,button{display:inline-block;background:var(--sun);color:var(--ink);border:0;border-radius:14px;padding:13px 26px;font:800 1.05rem Inter,system-ui,sans-serif;text-decoration:none;box-shadow:0 5px 0 #b77f00;cursor:pointer}
-.btn:active,button:active{transform:translateY(4px);box-shadow:0 1px 0 #b77f00}
-.intro{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding-top:72px;padding-bottom:96px}
-.intro p{font-size:1.2rem;margin:22px 0 32px;max-width:48ch;color:#dedbff}
-.shots{display:grid;gap:18px}
-img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:18px;background:var(--deep)}
-.shots img{border:5px solid #fff;box-shadow:0 20px 40px #0006}
-.shots img:nth-child(1){transform:rotate(3deg)}
-.shots img:nth-child(2){transform:rotate(-4deg);width:88%}
-.stats{background:var(--sun);text-align:center;padding:26px 0}
-.stats .wrap,.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.stats b{display:block;font:400 2.6rem 'Lilita One',Impact,sans-serif}
-.work figcaption{font-weight:800;margin-top:10px}
-.work a{color:inherit;text-decoration:none}
-.card{background:#fff;border:3px solid var(--ink);border-radius:22px;padding:30px;box-shadow:8px 8px 0 var(--ink);display:flex;flex-direction:column;gap:14px}
-.card.hot{background:var(--sun)}
-.cost{font-size:2.4rem;color:var(--blue)}
-.card .btn{margin-top:auto;text-align:center}
-.steps{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
-.steps li{counter-increment:s;border-top:6px solid var(--blue);padding-top:16px}
-.steps li::before{content:counter(s);font:400 3rem 'Lilita One',Impact,sans-serif;color:var(--coral);display:block}
-.split{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:start}
-form{background:#fff;color:var(--ink);padding:32px;border-radius:24px;display:grid;gap:16px;box-shadow:0 30px 60px #0007}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-label{display:grid;gap:5px;font-weight:600;font-size:.95rem}
-input,select,textarea{width:100%;min-width:0;font:inherit;padding:11px 13px;border:2px solid #cbc8ea;border-radius:10px;background:var(--paper);color:var(--ink)}
-:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
-.trap{position:absolute;left:-9999px}
-details{background:#fff;border-radius:14px;padding:18px 22px;margin-bottom:12px}
-summary{font-weight:800;cursor:pointer}
-footer{background:var(--deep);color:#dedbff;text-align:center;padding:28px}
-footer a{color:var(--sun)}
-@media(max-width:860px){.intro,.split,.grid,.steps{grid-template-columns:1fr}.stats b{font-size:1.8rem}.stats{font-size:.85rem}section{padding:60px 0}}
-@media(max-width:520px){.two{grid-template-columns:1fr}form{padding:22px}}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.65 Inter,system-ui,sans-serif;overflow-x:hidden}
+.wrap{max-width:1140px;margin:auto;padding-left:24px;padding-right:24px}
+h1,h2,h3,.logo,.cost,.stats b{font-family:Montserrat,sans-serif;font-weight:800;line-height:1.12}
+h1{font-size:clamp(2.25rem,4.8vw,3.9rem);letter-spacing:-.02em}
+h2{font-size:clamp(1.7rem,3.4vw,2.45rem);margin-bottom:14px;letter-spacing:-.015em}
+h3{font-size:1.2rem}
+.section-sub{color:var(--dim);max-width:60ch;margin-bottom:38px;font-size:1rem}
+section{padding:84px 0}
+.hero,.dark{background:radial-gradient(circle at 85% 10%,#3a1710,transparent 46%),radial-gradient(circle at 0 0,#2a070c,transparent 42%),var(--bg)}
+nav{display:flex;justify-content:space-between;align-items:center;padding-top:22px;gap:14px}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-size:.98rem;letter-spacing:.14em}
 .links{display:flex;gap:22px;align-items:center}
-.links a:not(.btn){color:#fff;text-decoration:none;font-weight:600}
-.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
-.chips button{background:transparent;color:#fff;border:2px solid #ffffff80;box-shadow:none;padding:8px 16px;font-size:.95rem}
-.chips button:hover{border-color:var(--sun);color:var(--sun)}
-.work img{transition:transform .2s}.work a:hover img{transform:scale(1.04)}
-.sticky{display:none}
-@media(max-width:860px){.links a:not(.btn),.links .btn{display:none}.sticky{display:block;position:fixed;left:16px;right:16px;bottom:16px;text-align:center;z-index:5}.sticky.off{display:none}footer{padding-bottom:100px}}
-h2{margin-bottom:40px}
-.grid{gap:36px}
-.steps{gap:32px}
-.steps h3{margin:8px 0 10px}
-figcaption{margin-top:14px!important}
-.card{gap:18px;padding:34px}
-.card .btn{margin-top:auto}
-.card p{margin-bottom:10px}
-details p,details[open] summary{margin-bottom:10px}
-@media(max-width:860px){.grid,.steps{gap:32px}h2{margin-bottom:28px}}
-textarea{resize:none}
-@media(max-width:860px){body{padding-bottom:90px}}
-.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.shots .pair img{width:100%;border-width:4px}
+.links a:not(.btn){color:#e2e8f0;text-decoration:none;font-weight:600;font-size:.94rem;transition:color .2s}
+.links a:not(.btn):hover{color:var(--accent)}
+.btn,button{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:linear-gradient(135deg,var(--crimson),var(--orange));color:#fff;border:0;border-radius:14px;padding:13px 26px;font:700 .98rem Inter,system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:transform .18s,box-shadow .18s,border-color .18s,background .18s}
+.btn:hover,button:hover{transform:translateY(-2px);box-shadow:0 10px 24px -6px rgba(200,75,32,.48)}
+.btn:active,button:active{transform:translateY(0)}
+.btn-outline{background:transparent;border:1.5px solid var(--border);color:var(--ink)}
+.btn-outline:hover{border-color:var(--accent);background:rgba(232,99,53,.1);box-shadow:none}
+.badge{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;background:rgba(128,11,22,.32);border:1px solid rgba(232,99,53,.35);color:var(--accent);font:700 .72rem Inter,sans-serif;text-transform:uppercase;letter-spacing:.12em;margin-bottom:20px}
+.intro{display:grid;grid-template-columns:1.08fr .92fr;gap:48px;align-items:center;padding-top:64px;padding-bottom:88px}
+.intro p{font-size:1.12rem;margin:20px 0 26px;max-width:50ch;color:var(--muted)}
+.quick-picks{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.quick-picks a{display:inline-flex;align-items:center;gap:7px;padding:8px 15px;border-radius:999px;border:1px solid #3a3f55;background:rgba(18,20,29,.8);color:#e2e8f0;text-decoration:none;font:600 .86rem Inter,sans-serif;transition:all .2s}
+.quick-picks a:hover,.quick-picks a.flagship{border-color:var(--orange);color:#fff}
+.quick-picks a.flagship{background:rgba(200,75,32,.18)}
+.shots{display:grid;gap:18px}
+img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:18px;background:var(--card)}
+.shots img{border:4px solid var(--border);box-shadow:0 20px 40px #0007}
+.shots img:nth-child(1){transform:rotate(2.5deg)}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,190px));justify-content:center;gap:26px;margin-top:-26px;position:relative}
+.shots .pair img{width:100%;aspect-ratio:9/16;border-width:4px}
 .shots .pair img:nth-child(1){transform:rotate(-3deg)}
 .shots .pair img:nth-child(2){transform:rotate(3deg)}
-.pair{grid-template-columns:repeat(2,minmax(0,190px));justify-content:center;gap:28px;margin-top:-30px;position:relative}
-.shots .pair img{aspect-ratio:9/16}
-
-:root{--blue:#E86335;--paper:#090A0F;--ink:#f1f5f9;color-scheme:dark}
-body{font-family:Inter,system-ui,sans-serif}
-h1,h2,h3,.logo,.cost,.stats b{font-family:Montserrat,sans-serif;font-weight:800}
-h1{font-size:clamp(2.4rem,5vw,4rem)}h2{font-size:clamp(1.7rem,3.5vw,2.4rem)}h3{font-size:1.25rem}
-.hero,.dark{background:radial-gradient(circle at 85% 10%,#3a1710,transparent 45%),radial-gradient(circle at 0 0,#2a070c,transparent 40%),#090A0F}
-.intro p{color:#cbd5e1}
-.logo{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-size:1rem;letter-spacing:.12em}
-.btn,button{background:linear-gradient(135deg,#800B16,#C84B20);color:#fff;box-shadow:none}
-.btn:active,button:active{box-shadow:none}
-.chips button{background:transparent}
-img{background:#12141D}.shots img{border-color:#232736}
-.stats{background:#12141D;border-block:1px solid #232736}.stats b{color:#E86335}
-.card,details,form{background:#12141D;border:1px solid #232736;box-shadow:none;color:#f1f5f9}
-.card.hot{background:#12141D;border:2px solid #C84B20}
-.card.hot .btn{background:linear-gradient(135deg,#800B16,#C84B20)!important}
-input,select,textarea{border-color:#3a3f55;background:#090A0F}
-form a{color:#E86335}
-footer{background:#06070B;color:#94a3b8;border-top:1px solid #232736}
-.sticky{color:#fff}
-@media(max-width:520px){.logo{font-size:.8rem}}
+.stats{background:var(--card);border-block:1px solid var(--border);text-align:center;padding:28px 0}
+.stats .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.stats b{display:block;font-size:2.3rem;color:var(--accent);margin-bottom:4px}
+.stats span{font-size:.92rem;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.services-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.card{position:relative;background:var(--card);border:1px solid var(--border);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:14px;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-3px);border-color:rgba(232,99,53,.55)}
+.card.hot{border:2px solid var(--orange)}
+.card-tag{position:absolute;top:-12px;right:18px;background:var(--orange);color:#fff;font:700 .66rem Inter,sans-serif;text-transform:uppercase;letter-spacing:.08em;padding:4px 10px;border-radius:999px}
+.card ul{list-style:none;display:grid;gap:7px;color:var(--muted);font-size:.9rem;margin:2px 0 8px}
+.card ul li{display:flex;gap:8px;align-items:flex-start}
+.card ul li::before{content:"✓";color:var(--accent);font-weight:800;flex-shrink:0}
+.cost{font-size:2rem;color:var(--accent)}
+.card p{color:var(--muted);font-size:.94rem;line-height:1.6}
+.card .btn,.card .btn-outline{margin-top:auto;width:100%}
+.work figcaption{font-weight:700;margin-top:12px;font-size:.95rem}
+.work a{color:inherit;text-decoration:none}
+.work img{transition:transform .2s}
+.work a:hover img{transform:scale(1.03)}
+.steps{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.steps li{counter-increment:s;border-top:5px solid var(--orange);padding-top:16px}
+.steps li::before{content:counter(s);font:800 2.5rem Montserrat,sans-serif;color:var(--accent);display:block;margin-bottom:6px}
+.steps h3{margin-bottom:6px}
+.steps li p{color:var(--dim);font-size:.94rem}
+.split{display:grid;grid-template-columns:1fr 1.15fr;gap:52px;align-items:start}
+.service-tabs{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:20px 0}
+.service-tab{background:rgba(18,20,29,.9);border:1.5px solid var(--border);color:#e2e8f0;padding:11px 14px;border-radius:12px;font:700 .88rem Inter,sans-serif;text-align:left;justify-content:flex-start;box-shadow:none}
+.service-tab:hover{border-color:var(--orange);transform:none;box-shadow:none}
+.service-tab.active{background:rgba(200,75,32,.22);border-color:var(--orange);color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}
+.chips button{background:transparent;color:#e2e8f0;border:1.5px solid #3a3f55;box-shadow:none;padding:7px 14px;font:600 .86rem Inter,sans-serif;border-radius:999px}
+.chips button:hover{border-color:var(--accent);color:var(--accent);transform:none;box-shadow:none}
+form{background:var(--card);border:1px solid var(--border);color:var(--ink);padding:32px;border-radius:22px;display:grid;gap:16px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:grid;gap:6px;font-weight:600;font-size:.9rem;color:#e2e8f0}
+input,select,textarea{width:100%;min-width:0;font:inherit;font-size:.95rem;padding:11px 13px;border:1.5px solid #3a3f55;border-radius:10px;background:var(--bg);color:var(--ink)}
+textarea{resize:vertical;min-height:120px}
+:focus-visible{outline:2.5px solid var(--accent);outline-offset:2px}
+form small{color:var(--dim);font-size:.82rem}
+form a{color:var(--accent)}
+.trap{position:absolute;left:-9999px}
+#msg{font-size:.92rem;font-weight:600;color:var(--accent)}
+details{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px 22px;margin-bottom:12px}
+summary{font-weight:700;cursor:pointer;font-size:.98rem}
+details p{color:var(--muted);margin-top:10px;font-size:.95rem}
+footer{background:#06070B;color:var(--dim);text-align:center;padding:30px 20px;border-top:1px solid var(--border);font-size:.9rem}
+footer a{color:var(--accent);text-decoration:none}
+footer a:hover{text-decoration:underline}
+.sticky{display:none}
+@media(max-width:1040px){.services-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:860px){
+  .intro,.split,.grid,.steps{grid-template-columns:1fr}
+  .stats b{font-size:1.75rem}
+  .stats span{font-size:.82rem}
+  section{padding:60px 0}
+  .links a:not(.btn),.links .btn{display:none}
+  .sticky{display:inline-flex;position:fixed;left:16px;right:16px;bottom:16px;z-index:20}
+  .sticky.off{display:none}
+  footer{padding-bottom:96px}
+}
+@media(max-width:560px){
+  .services-grid,.two,.service-tabs{grid-template-columns:1fr}
+  form{padding:22px}
+  .logo{font-size:.8rem}
+}
 </style>
 </head>
 <body>
 <header class="hero">
-<nav class="wrap"><a class="logo" href="/"><svg viewBox="0 0 200 145" width="40" height="30" aria-hidden="true"><polygon points="103,10 75,78 88,108 128,85" fill="#800B16"/><polygon points="22,38 72,78 89,130 45,122" fill="#C84B20"/><polygon points="90,112 96,129 148,121 190,46" fill="#C84B20"/></svg>TANTRUM GAMES STUDIO</a><div class="links"><a href="/">Studio home</a><a href="#work">Games</a><a href="#prices">Prices</a><a href="#faq">Questions</a><a class="btn" href="#start">Send your idea</a></div></nav>
-<div class="wrap intro">
-<div>
-<h1>Got a game idea? Let’s build it.</h1>
-<p>Pitch the World. We’ll Build, Ship, and Monetize Your Game Across Mobile, PC, and Web.</p>
-<a class="btn" href="#start">Start my game</a>
-</div>
-<div class="shots">
-<img src="https://play-lh.googleusercontent.com/GFFyzmDKqHYGdORTTybrOihX2EsDd0rlwX2kqOZRgcN27db6rmQiFScgekEEQa9jv6miLEP58TdJ_V3hWxvAQEc=w526-h296" alt="Quess board game screenshot">
-<div class="pair"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphYn1wh7ChxgBlpgJG05j9iJymed408ohwIZUiNIBjjh-7dqVgVRvJB1r3HMwiNgtfnhnDbw51fIUCpTHf5XiMcA4Lfu1io=w540-h960" alt="GT Bike Stunt screenshot"><img src="https://play-lh.googleusercontent.com/XYMnM3JfvgoxGDRxbgC16M5gMoAsYeU7NWS4dCnKtxbBI3Nw4egN6exlw4-hY1yQbzVVlz5rvWlId2v0Gc8KrA=w540-h960" alt="GT Bike Stunt screenshot"></div>
-</div>
-</div>
+  <nav class="wrap">
+    <a class="logo" href="/">
+      <svg viewBox="0 0 200 145" width="40" height="30" aria-hidden="true">
+        <polygon points="103,10 75,78 88,108 128,85" fill="#800B16"/>
+        <polygon points="22,38 72,78 89,130 45,122" fill="#C84B20"/>
+        <polygon points="90,112 96,129 148,121 190,46" fill="#C84B20"/>
+      </svg>
+      TANTRUM GAMES STUDIO
+    </a>
+    <div class="links">
+      <a href="/">Studio home</a>
+      <a href="#services">Services</a>
+      <a href="#work">Games</a>
+      <a href="#prices">Prices</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn" href="#start">Order a project</a>
+    </div>
+  </nav>
+
+  <div class="wrap intro">
+    <div>
+      <div class="badge">Games (First Niche) &bull; Apps &bull; Websites &bull; Software</div>
+      <h1>Games, apps, websites &amp; custom software — built to order.</h1>
+      <p>Games are our first niche and flagship craft. Need a custom mobile app, responsive website, or tailored software built around your exact requirements? Tell us what you need and we’ll deliver a quote and timeline.</p>
+      <a class="btn" href="#start">Start my project</a>
+      <div class="quick-picks" aria-label="Jump to service">
+        <a href="#start" class="flagship" data-select-service="game">Game Development</a>
+        <a href="#start" data-select-service="app">Mobile / Web App</a>
+        <a href="#start" data-select-service="website">Website</a>
+        <a href="#start" data-select-service="software">Custom Software</a>
+      </div>
+    </div>
+    <div class="shots">
+      <img src="https://play-lh.googleusercontent.com/GFFyzmDKqHYGdORTTybrOihX2EsDd0rlwX2kqOZRgcN27db6rmQiFScgekEEQa9jv6miLEP58TdJ_V3hWxvAQEc=w526-h296" alt="Quess board game screenshot">
+      <div class="pair">
+        <img src="https://play-lh.googleusercontent.com/pcsb/AEecphYn1wh7ChxgBlpgJG05j9iJymed408ohwIZUiNIBjjh-7dqVgVRvJB1r3HMwiNgtfnhnDbw51fIUCpTHf5XiMcA4Lfu1io=w540-h960" alt="GT Bike Stunt screenshot">
+        <img src="https://play-lh.googleusercontent.com/XYMnM3JfvgoxGDRxbgC16M5gMoAsYeU7NWS4dCnKtxbBI3Nw4egN6exlw4-hY1yQbzVVlz5rvWlId2v0Gc8KrA=w540-h960" alt="GT Bike Stunt screenshot">
+      </div>
+    </div>
+  </div>
 </header>
-<div class="stats"><div class="wrap"><div><b>6 years</b>building games and software</div><div><b>30+</b>client games and projects</div><div><b>18M+</b>downloads of five Android games our team worked on</div></div></div>
+
+<div class="stats">
+  <div class="wrap">
+    <div><b>6 years</b><span>building games and software</span></div>
+    <div><b>30+</b><span>client games, apps &amp; projects</span></div>
+    <div><b>18M+</b><span>downloads of Android games our team worked on</span></div>
+  </div>
+</div>
+
 <main>
-<section class="wrap work" id="work">
-<h2>Games our team has worked on</h2>
-<div class="grid">
-<figure><a href="https://store.steampowered.com/app/3962760/Quess/"><img src="https://play-lh.googleusercontent.com/GFFyzmDKqHYGdORTTybrOihX2EsDd0rlwX2kqOZRgcN27db6rmQiFScgekEEQa9jv6miLEP58TdJ_V3hWxvAQEc=w526-h296" alt=""><figcaption>Quess: multiplayer board games</figcaption></a></figure>
-<figure><a href="https://play.google.com/store/apps/details?id=com.frolics.car.stunt.race.master3d&pcampaignid=web_share"><img src="https://play-lh.googleusercontent.com/ZAQTIGKKz9mnjuwJoOr4Vn3sgG1EdnhksvGRbdZjKa40I8I5H50X9B_Imre5UKlyFLjzuddNoMmu2fTNT722tns=w526-h296" alt=""><figcaption>Car Stunt Games 3D: gameplay</figcaption></a></figure>
-<figure><a href="https://play.google.com/store/apps/details?id=com.sg.hospital.simulator.game"><img src="https://play-lh.googleusercontent.com/mwHdia01JuV7YZ_ZtjND5BXNYpRm2jGE4mjo5A9etxhBxgjk6s1_huKyFazy8kr3k-nm8MUUDmvG0ShKj_4zwg=w526-h296" alt=""><figcaption>Surgery Simulator: interactive play</figcaption></a></figure>
-</div>
-</section>
-<section class="wrap" style="padding-top:0" id="prices">
-<h2>Pick your starting point</h2>
-<div class="grid">
-<div class="card"><h3>Simple game</h3><div class="cost">From $198</div><p>One game mechanic, ready-made art and sound, basic ads and one revision. About 2–3 days of building. $99 to start, $99 on delivery. Store fees extra.</p><a class="btn" href="#start" data-pack="Simple game">Choose simple</a></div>
-<div class="card hot"><h3>Polished game</h3><div class="cost">Custom quote</div><p>More content and design, with ads and in-app purchases set up so your game is ready to earn.</p><a class="btn" style="background:#fff" href="#start" data-pack="Polished game">Get a quote</a></div>
-<div class="card"><h3>Big idea</h3><div class="cost">Custom quote</div><p>Online multiplayer, simulations and larger projects, planned in stages.</p><a class="btn" href="#start" data-pack="Big idea">Talk it through</a></div>
-</div>
-</section>
-<section class="wrap" style="padding-top:0">
-<h2>From idea to game</h2>
-<ol class="steps"><li><h3>Share</h3>Send your idea with the form.</li><li><h3>Plan</h3>We reply with questions, a quote and a timeline.</li><li><h3>Build</h3>You pay the first part and work starts.</li><li><h3>Play</h3>You test it, we make the agreed changes, and you pay the rest.</li></ol>
-</section>
-<section class="dark" id="start">
-<div class="wrap split">
-<div><h2>Tell me your idea</h2><p>A few lines are enough. What does the player do? Is there a game like it?</p><p style="margin-top:20px">Not sure where to begin? Tap one:</p><div class="chips"><button type="button">Racing</button><button type="button">Puzzle</button><button type="button">Board game</button><button type="button">Shooter</button><button type="button">Simulator</button><button type="button">Action</button><button type="button">Adventure</button><button type="button">Arcade</button><button type="button">Casual</button><button type="button">Sports</button><button type="button">Strategy</button><button type="button">RPG</button><button type="button">Platformer</button><button type="button">Card game</button><button type="button">Word game</button><button type="button">Educational</button><button type="button">Multiplayer</button><button type="button">Horror</button><button type="button">Something else</button></div></div>
-<form id="f">
-<label>Your name<input name="name" required autocomplete="name"></label>
-<label>Email<input name="email" type="email" required autocomplete="email"></label>
-<label>Your game idea<textarea name="idea" rows="5" maxlength="3000" required></textarea></label>
-<div class="two"><label>Budget<select name="budget"><option>Not sure yet</option><option>$198–499</option><option>$500–1,999</option><option>$2,000 or more</option></select></label><label>When would you like your game ready? (optional)<input name="deadline"></label></div>
-<label>WhatsApp number (optional)<input name="whatsapp" type="tel" autocomplete="tel"></label>
-<label class="trap" aria-hidden="true">Leave empty<input name="website" tabindex="-1" autocomplete="off"></label>
-<button>Send my idea</button>
-<small>Your details are saved privately and used only to reply to you. <a href="/privacy.html">Privacy Policy</a></small>
-<div id="msg" role="status"></div>
-</form>
-</div>
-</section>
-<section class="wrap" id="faq">
-<h2>Good to know</h2>
-<details><summary>Will my game make money?</summary>It can. We add ads and in-app purchases so your game is set up to earn, and your earnings depend on how many people play it.</details>
-<details><summary>Can you publish it on Google Play?</summary>Yes. We help you publish it under your own account. Google reviews new apps and may require testing before release, so allow some extra time.</details>
-<details><summary>Who owns the game?</summary>You do. Once paid in full, the game and the code we write for it are yours. Any third-party art, sound or tools stay under their own licences.</details>
-</section>
+  <section class="wrap" id="services">
+    <h2>What we build for clients</h2>
+    <p class="section-sub">Choose your category below. Whether you are launching a game, an app, a website, or custom software, we scope and build around your requirements.</p>
+    <div class="services-grid">
+      <div class="card hot">
+        <span class="card-tag">First Niche &bull; Flagship</span>
+        <h3>Game Development</h3>
+        <p>Unity 2D &amp; 3D games for mobile, PC, and web with smooth gameplay and monetization built in.</p>
+        <ul>
+          <li>Android, iOS, PC &amp; WebGL</li>
+          <li>Physics &amp; Photon multiplayer</li>
+          <li>Ads, IAP &amp; store publishing</li>
+        </ul>
+        <a class="btn" href="#start" data-select-service="game">Order a game</a>
+      </div>
+
+      <div class="card">
+        <h3>App Development</h3>
+        <p>Custom mobile and web apps tailored to your users, brand, and business workflow.</p>
+        <ul>
+          <li>Android, iOS &amp; cross-platform</li>
+          <li>Auth, APIs &amp; push notifications</li>
+          <li>Payments, Firebase &amp; dashboards</li>
+        </ul>
+        <a class="btn btn-outline" href="#start" data-select-service="app">Order an app</a>
+      </div>
+
+      <div class="card">
+        <h3>Website Development</h3>
+        <p>Fast, responsive websites and web platforms engineered to look sharp and convert visitors.</p>
+        <ul>
+          <li>Business sites &amp; landing pages</li>
+          <li>E-commerce, portfolios &amp; CMS</li>
+          <li>SEO, performance &amp; analytics</li>
+        </ul>
+        <a class="btn btn-outline" href="#start" data-select-service="website">Order a website</a>
+      </div>
+
+      <div class="card">
+        <h3>Custom Software</h3>
+        <p>Bespoke software solutions built to automate processes and solve real operational problems.</p>
+        <ul>
+          <li>Desktop apps &amp; backend APIs</li>
+          <li>Automation scripts &amp; bots</li>
+          <li>Internal tools, CRM &amp; SaaS MVPs</li>
+        </ul>
+        <a class="btn btn-outline" href="#start" data-select-service="software">Order software</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap work" style="padding-top:0" id="work">
+    <h2>Games our team has worked on</h2>
+    <p class="section-sub">A look at titles from our flagship game development niche.</p>
+    <div class="grid">
+      <figure><a href="https://store.steampowered.com/app/3962760/Quess/"><img src="https://play-lh.googleusercontent.com/GFFyzmDKqHYGdORTTybrOihX2EsDd0rlwX2kqOZRgcN27db6rmQiFScgekEEQa9jv6miLEP58TdJ_V3hWxvAQEc=w526-h296" alt="Quess multiplayer board games"><figcaption>Quess: multiplayer board games</figcaption></a></figure>
+      <figure><a href="https://play.google.com/store/apps/details?id=com.frolics.car.stunt.race.master3d&pcampaignid=web_share"><img src="https://play-lh.googleusercontent.com/ZAQTIGKKz9mnjuwJoOr4Vn3sgG1EdnhksvGRbdZjKa40I8I5H50X9B_Imre5UKlyFLjzuddNoMmu2fTNT722tns=w526-h296" alt="Car Stunt Games 3D"><figcaption>Car Stunt Games 3D: gameplay</figcaption></a></figure>
+      <figure><a href="https://play.google.com/store/apps/details?id=com.sg.hospital.simulator.game"><img src="https://play-lh.googleusercontent.com/mwHdia01JuV7YZ_ZtjND5BXNYpRm2jGE4mjo5A9etxhBxgjk6s1_huKyFazy8kr3k-nm8MUUDmvG0ShKj_4zwg=w526-h296" alt="Surgery Simulator"><figcaption>Surgery Simulator: interactive play</figcaption></a></figure>
+    </div>
+  </section>
+
+  <section class="wrap" style="padding-top:0" id="prices">
+    <h2>Pick your starting point</h2>
+    <p class="section-sub">Clear starting options for games, plus tailored quotes for custom apps, websites, and software based on your requirements.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Starter Build</h3>
+        <div class="cost">From $198</div>
+        <p>Ideal for a simple game (one core mechanic, ready-made art/sound, basic ads, 2–3 days) or a single-page landing website. Split 50/50 on start and delivery. Store/hosting fees extra.</p>
+        <a class="btn btn-outline" href="#start" data-pack="Starter Build">Choose starter</a>
+      </div>
+      <div class="card hot">
+        <span class="card-tag">Most Popular</span>
+        <h3>Polished Game / App / Site</h3>
+        <div class="cost">Custom quote</div>
+        <p>Full-featured mobile or PC games with ads &amp; IAP, custom Android/iOS apps, or multi-page business &amp; e-commerce websites tailored to your brand.</p>
+        <a class="btn" href="#start" data-pack="Polished Game / App / Site">Get a quote</a>
+      </div>
+      <div class="card">
+        <h3>Custom Software &amp; Scale</h3>
+        <div class="cost">Custom quote</div>
+        <p>Online multiplayer games, SaaS MVPs, backend APIs, automation tools, desktop software, and complex systems planned in clear milestones.</p>
+        <a class="btn btn-outline" href="#start" data-pack="Custom Software & Scale">Talk it through</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" style="padding-top:0">
+    <h2>From requirements to launch</h2>
+    <p class="section-sub">A straightforward process for games, apps, websites, and custom software.</p>
+    <ol class="steps">
+      <li><h3>Share</h3><p>Send your requirements, goals, and target platform with the form below.</p></li>
+      <li><h3>Plan</h3><p>We reply with clarifying questions, scope, a transparent quote, and a timeline.</p></li>
+      <li><h3>Build</h3><p>You approve the milestone deposit and development begins with regular updates.</p></li>
+      <li><h3>Launch</h3><p>You test everything, we apply the agreed revisions, hand over source code, and help deploy.</p></li>
+    </ol>
+  </section>
+
+  <section class="dark" id="start">
+    <div class="wrap split">
+      <div>
+        <h2>Tell us what you need built</h2>
+        <p style="color:var(--muted)">Pick a service type below and share a few lines about your project. What should it do, who is it for, and are there any examples you like?</p>
+
+        <div class="service-tabs" role="tablist" aria-label="Select service">
+          <button type="button" class="service-tab active" data-service-btn="game">🎮 Game Development</button>
+          <button type="button" class="service-tab" data-service-btn="app">📱 App Development</button>
+          <button type="button" class="service-tab" data-service-btn="website">🌐 Website Development</button>
+          <button type="button" class="service-tab" data-service-btn="software">💻 Custom Software</button>
+        </div>
+
+        <p id="chips-heading" style="color:var(--dim);font-size:.92rem;margin-top:8px">Not sure where to begin? Tap a genre or feature to add it:</p>
+        <div class="chips" id="chips-container"></div>
+      </div>
+
+      <form id="f">
+        <div class="two">
+          <label>Service needed
+            <select name="service_type" id="service-select">
+              <option value="game">Game Development (Flagship)</option>
+              <option value="app">Mobile / Web App</option>
+              <option value="website">Website Development</option>
+              <option value="software">Custom Software</option>
+            </select>
+          </label>
+          <label>Target platform
+            <select name="platform" id="platform-select">
+              <option value="Not sure yet">Not sure yet</option>
+              <option value="Android & iOS (Mobile)">Android &amp; iOS (Mobile)</option>
+              <option value="Android only">Android only</option>
+              <option value="Web / Browser">Web / Browser</option>
+              <option value="Desktop (Windows / macOS / Linux)">Desktop (Windows / macOS / Linux)</option>
+              <option value="Cross-Platform / Multiple">Cross-Platform / Multiple</option>
+            </select>
+          </label>
+        </div>
+        <div class="two">
+          <label>Your name<input name="name" required autocomplete="name"></label>
+          <label>Email<input name="email" type="email" required autocomplete="email"></label>
+        </div>
+        <label><span id="idea-label">Your game idea &amp; requirements</span><textarea name="idea" id="idea-input" rows="5" maxlength="3000" required placeholder="Describe the core features, gameplay/workflow, references, or goals…"></textarea></label>
+        <div class="two">
+          <label>Budget
+            <select name="budget">
+              <option>Not sure yet</option>
+              <option>$198–499</option>
+              <option>$500–1,999</option>
+              <option>$2,000–4,999</option>
+              <option>$5,000 or more</option>
+            </select>
+          </label>
+          <label>Desired timeline (optional)<input name="deadline" placeholder="e.g. 2 weeks, next month"></label>
+        </div>
+        <label>WhatsApp number (optional)<input name="whatsapp" type="tel" autocomplete="tel"></label>
+        <label class="trap" aria-hidden="true">Leave empty<input name="website" tabindex="-1" autocomplete="off"></label>
+        <button type="submit">Send my requirements</button>
+        <small>Your details are saved privately and used only to reply to you. <a href="/privacy.html">Privacy Policy</a></small>
+        <div id="msg" role="status"></div>
+      </form>
+    </div>
+  </section>
+
+  <section class="wrap" id="faq">
+    <h2>Good to know</h2>
+    <details>
+      <summary>Do you only build games?</summary>
+      <p>No! Games are our first niche and flagship specialty, and we also build custom mobile &amp; web apps, websites, and tailored software (desktop apps, APIs, dashboards, automation tools, and SaaS MVPs) to match your requirements.</p>
+    </details>
+    <details>
+      <summary>Will my game or app make money?</summary>
+      <p>It can. We can integrate ads, in-app purchases, subscriptions, or payment gateways so your product is ready to earn. Your earnings depend on your audience, marketing, and usage.</p>
+    </details>
+    <details>
+      <summary>Can you publish or deploy the finished product?</summary>
+      <p>Yes. We help publish games and apps to Google Play / App Store under your own account, and deploy websites, APIs, and software to your preferred hosting or cloud provider.</p>
+    </details>
+    <details>
+      <summary>Who owns the code and final product?</summary>
+      <p>You do. Once paid in full, the custom code and deliverables we create for you are yours. Any third-party assets, libraries, or tools remain under their respective licences.</p>
+    </details>
+  </section>
 </main>
-<footer><a href="/">Studio home</a> | <a href="/privacy.html">Privacy Policy</a><br>© Tantrum Games Studio</footer>
-<a class="btn sticky" href="#start">Send your idea</a>
+
+<footer>
+  <a href="/">Studio home</a> | <a href="#services">Services</a> | <a href="/privacy.html">Privacy Policy</a><br>
+  © <span id="yr"></span> Tantrum Games Studio
+</footer>
+
+<a class="btn sticky" href="#start">Order a project</a>
+
 <script>
 const URL_ = 'https://script.google.com/macros/s/AKfycbyd7P_8Y8YN2j6En3jzHHoDS-eUcezlvljH_yqZsdfBAjb3_L0fRbRig8z0dzs-3HaNQw/exec';
-const f = document.getElementById('f'), msg = document.getElementById('msg');
+const f = document.getElementById('f');
+const msg = document.getElementById('msg');
+const serviceSelect = document.getElementById('service-select');
+const platformSelect = document.getElementById('platform-select');
+const ideaLabel = document.getElementById('idea-label');
+const ideaInput = document.getElementById('idea-input');
+const chipsContainer = document.getElementById('chips-container');
+const chipsHeading = document.getElementById('chips-heading');
 const q = new URLSearchParams(location.search);
 const source = ['utm_source','utm_campaign','utm_content'].map(k => q.get(k)).filter(Boolean).join(' / ') || document.referrer || 'direct';
+
+document.getElementById('yr').textContent = new Date().getFullYear();
+
+const SERVICE_CONFIG = {
+  game: {
+    name: 'Game Development',
+    label: 'Your game idea & requirements',
+    placeholder: 'What does the player do? 2D or 3D? Is there a game like it? Include any monetization or multiplayer needs…',
+    heading: 'Not sure where to begin? Tap a game genre to add it:',
+    chipPrefix: 'Genre',
+    chips: ['Racing','Puzzle','Board game','Shooter','Simulator','Action','Adventure','Arcade','Casual','Sports','Strategy','RPG','Platformer','Card game','Word game','Educational','Multiplayer','Horror','Something else']
+  },
+  app: {
+    name: 'Mobile / Web App Development',
+    label: 'Your app requirements & features',
+    placeholder: 'Describe the main screens, user roles, login/payments, APIs, or reference apps…',
+    heading: 'Tap an app feature or type to add it to your brief:',
+    chipPrefix: 'App Type / Feature',
+    chips: ['Android & iOS','Booking / Scheduling','E-commerce','Social / Chat','Delivery / Tracking','Fitness / Health','Education / LMS','Admin Dashboard','User Login & Auth','Payment Gateway','Push Notifications','Firebase / Cloud Sync','API Integration','MVP Prototype']
+  },
+  website: {
+    name: 'Website Development',
+    label: 'Your website goals & requirements',
+    placeholder: 'How many pages or sections do you need? Do you need a store, booking form, CMS, or custom web app features?',
+    heading: 'Tap a website type or feature to add it to your brief:',
+    chipPrefix: 'Website Type',
+    chips: ['Business Website','Landing Page','Portfolio','E-commerce Store','Booking Site','Blog / CMS','SaaS / Web App','Redesign','SEO Setup','Custom Forms','Dashboard / Portal','Analytics Integration']
+  },
+  software: {
+    name: 'Custom Software Development',
+    label: 'Your software requirements & workflow',
+    placeholder: 'What problem should this software solve? Mention platforms, integrations, automation, or data workflows…',
+    heading: 'Tap a software category to add it to your brief:',
+    chipPrefix: 'Software Type',
+    chips: ['Desktop App','Automation / Bot','Backend API','Custom CRM / ERP','Internal Tool','Admin Panel','Data Dashboard','SaaS MVP','Database Design','Third-Party Integration','Desktop Utility','Script / CLI Tool']
+  }
+};
+
+let selectedPack = '';
+
+function setService(type) {
+  if (!SERVICE_CONFIG[type]) type = 'game';
+  const cfg = SERVICE_CONFIG[type];
+  serviceSelect.value = type;
+  ideaLabel.textContent = cfg.label;
+  ideaInput.placeholder = cfg.placeholder;
+  chipsHeading.textContent = cfg.heading;
+
+  document.querySelectorAll('[data-service-btn]').forEach(btn => {
+    btn.classList.toggle('active', btn.dataset.serviceBtn === type);
+  });
+
+  chipsContainer.innerHTML = '';
+  cfg.chips.forEach(text => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.textContent = text;
+    b.addEventListener('click', () => {
+      ideaInput.value += (ideaInput.value && !ideaInput.value.endsWith('\n') ? '\n' : '') + cfg.chipPrefix + ': ' + text + ' — ';
+      ideaInput.focus();
+    });
+    chipsContainer.appendChild(b);
+  });
+}
+
+document.querySelectorAll('[data-service-btn]').forEach(btn => {
+  btn.addEventListener('click', () => setService(btn.dataset.serviceBtn));
+});
+
+serviceSelect.addEventListener('change', () => setService(serviceSelect.value));
+
+document.querySelectorAll('[data-select-service]').forEach(el => {
+  el.addEventListener('click', () => setService(el.dataset.selectService));
+});
+
+document.querySelectorAll('[data-pack]').forEach(a => {
+  a.addEventListener('click', () => {
+    selectedPack = a.dataset.pack;
+    ideaInput.value = 'Package: ' + selectedPack + '\n' + ideaInput.value.replace(/^Package: .*\n/, '');
+  });
+});
+
+// Initialize from ?service=... query param if present
+const initialService = (q.get('service') || 'game').toLowerCase();
+setService(initialService);
+
 f.addEventListener('submit', async e => {
   e.preventDefault();
-  const b = f.querySelector('button');
-  b.disabled = true;
-  msg.textContent = 'Sending your idea…';
-  const data = new URLSearchParams(new FormData(f));
+  const submitBtn = f.querySelector('button[type="submit"]');
+  submitBtn.disabled = true;
+  msg.textContent = 'Sending your requirements…';
+
+  const serviceKey = serviceSelect.value;
+  const serviceName = (SERVICE_CONFIG[serviceKey] && SERVICE_CONFIG[serviceKey].name) || serviceKey;
+  const platform = platformSelect.value;
+
+  const data = new URLSearchParams();
+  data.set('name', f.elements.name.value);
+  data.set('email', f.elements.email.value);
+  data.set('budget', f.elements.budget.value);
+  data.set('deadline', f.elements.deadline.value);
+  data.set('whatsapp', f.elements.whatsapp.value);
+  data.set('website', f.elements.website.value);
   data.set('source', source);
+  // Prepend structured metadata to `idea` so the existing Google Apps Script backend stores everything without schema changes
+  data.set('idea', `[Service: ${serviceName}]\n[Platform: ${platform}]\n${f.elements.idea.value}`);
+
   try {
-    const r = await fetch(URL_, {method:'POST', body:data});
+    const r = await fetch(URL_, { method: 'POST', body: data });
     if (!(await r.json()).ok) throw new Error();
     f.reset();
-    msg.textContent = 'Your idea was sent. We’ll reply by email.';
+    setService(serviceKey);
+    selectedPack = '';
+    msg.textContent = 'Your requirements were sent. We’ll reply by email with next steps.';
   } catch {
-    msg.textContent = 'We couldn’t confirm your idea was sent. Please email it to tantrumgamesstudio40@gmail.com.';
+    msg.textContent = 'We couldn’t confirm your submission. Please email your requirements to tantrumgamesstudio40@gmail.com.';
   }
-  b.disabled = false;
+  submitBtn.disabled = false;
 });
-document.querySelectorAll('[data-pack]').forEach(a => a.addEventListener('click', () => {
-  const t = f.elements.idea;
-  t.value = 'Package: ' + a.dataset.pack + '\n' + t.value.replace(/^Package: .*\n/, '');
-}));
-document.querySelectorAll('.chips button').forEach(c => c.addEventListener('click', () => {
-  const t = f.elements.idea;
-  t.value += (t.value && !t.value.endsWith('\n') ? '\n' : '') + 'Genre: ' + c.textContent + '. My idea: ';
-  t.focus();
-}));
+
 new IntersectionObserver(([x]) => document.querySelector('.sticky').classList.toggle('off', x.isIntersecting)).observe(document.getElementById('start'));
 </script>
 </body>
