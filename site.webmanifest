@@ -1,0 +1,16 @@
+{
+  "name": "Tantrum Games Studio",
+  "short_name": "Tantrum Studio",
+  "description": "Independent studio building mobile & PC games, custom apps, websites, and tailored software.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090A0F",
+  "theme_color": "#090A0F",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
